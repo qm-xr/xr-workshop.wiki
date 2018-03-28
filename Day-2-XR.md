@@ -21,7 +21,8 @@ Presentation (30mins) -> tutorial(45 mins) -> demo (45 mins) - break (30 mins)
 + arcore/arkit - ground plane equivalent
 
 **Resources**
-+ [vuforia smaples](https://developer.vuforia.com/downloads/samples). 
++ [vuforia smaples](https://developer.vuforia.com/downloads/samples).
++ [Good walkthrough of ARKit](http://talesfromtherift.com/learning-arkit-and-unity3d/) 
 
 **Examples**
 + Stuff [putting dicks on sculptures ar](https://vimeo.com/170547196)
