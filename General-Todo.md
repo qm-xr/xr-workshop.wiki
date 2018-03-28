@@ -1,0 +1,3 @@
+- [x] Make git for MATXR
+- [x] make wiki in git
+- [ ] Setup project folders for each topic (Intro, VR, AR)
