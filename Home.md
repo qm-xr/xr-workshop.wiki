@@ -131,14 +131,3 @@ Presentation (30mins) -> tutorial(1hour) -> demo (30mins) - break (30 mins)
 Portals for VR: [Pricy asset](https://assetstore.unity.com/packages/tools/particles-effects/portalkit-pro-vr-and-mobile-supported-81638)
 
 [XR Best Practises](https://library.vuforia.com/content/vuforia-library/en/articles/Best_Practices/Best-practices-for-hybrid-VRAR-experiences.html)
-
-# Project Todo
-
-- [ ] Coroutine in intro-2-unity - make it have multiple yields
-- [ ] Turn mobile vr in non-mobile vr - vive based
-
-
-# General Todo
-
-- [ ] Make git for MATXR
-- [ ] make wiki in git, use pages for topics
